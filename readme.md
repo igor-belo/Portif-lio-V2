@@ -90,7 +90,8 @@ colors: {
 }
 Lembre-se de alterar também no arquivo css/styles.css (para a barra de rolagem e o botão toggle).
 
-📬 Contato
+
+
 Desenvolvido por Igor Belo.
 
-Feito com 💙 e muito café.
+Feito com muito café.

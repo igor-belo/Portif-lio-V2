@@ -53,14 +53,12 @@ const translations = {
         
         projectsTitle: "Projects",
         
-
         proj1Title: "Backup & Restore",
         proj1Desc: "Tool developed in Python/Tkinter for automated PostgreSQL backups.",
         proj2Title: "Insert Generator",
         proj2Desc: "Python script that generates SQL INSERTs from Excel/CSV files.",
         proj3Title: "Portfolio V1",
         proj3Desc: "Previous version of my portfolio, focused on responsive HTML and CSS.",
-
 
         proj4Title: "Studio Afro Alacoque",
         proj4Desc: "Modern institutional Landing Page developed with interactive 3D effects and fully responsive design."
@@ -91,7 +89,22 @@ toggle.addEventListener('change', function() {
     document.getElementById('proj-2-desc').textContent = t.proj2Desc;
     document.getElementById('proj-3-title').textContent = t.proj3Title;
     document.getElementById('proj-3-desc').textContent = t.proj3Desc;
-
+    
     document.getElementById('proj-4-title').textContent = t.proj4Title;
     document.getElementById('proj-4-desc').textContent = t.proj4Desc;
+});
+
+window.addEventListener("load", () => {
+    const loader = document.getElementById("loading-screen");
+    const body = document.body;
+
+    setTimeout(() => {
+        loader.classList.add("loader-hidden");
+        body.classList.remove("loading");
+        body.classList.add("loaded");
+        
+        loader.addEventListener("transitionend", () => {
+            loader.remove();
+        });
+    }, 500);
 });

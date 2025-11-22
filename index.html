@@ -5,17 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Igor Belo | Portfolio</title>
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    
     <script src="https://cdn.tailwindcss.com"></script>
-    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
     <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
-
     <link rel="stylesheet" href="css/styles.css">
-
     <script>
         tailwind.config = {
             theme: {
@@ -37,9 +31,13 @@
         }
     </script>
 </head>
-<body class="bg-navy text-slate font-sans leading-relaxed selection:bg-accent selection:text-navy flex flex-col min-h-screen">
+<body class="bg-navy text-slate font-sans leading-relaxed selection:bg-accent selection:text-navy flex flex-col min-h-screen loading overflow-hidden">
 
     <div id="tsparticles" class="fixed inset-0 -z-10"></div>
+
+    <div id="loading-screen">
+        <div class="spinner"></div>
+    </div>
 
     <header class="fixed w-full top-0 z-50 bg-navy/90 backdrop-blur-sm py-4 px-6 flex justify-between items-center shadow-lg">
         <div class="flex items-center">
@@ -63,7 +61,7 @@
                 <span id="hero-role">Back-End Developer.</span>
             </h2>
             <p class="max-w-xl text-lg mb-10" id="hero-desc">
-                Sou um estudante de Análise e Desenvolvimento de Sistemas focado em construir soluções robustas e escaláveis utilizando Python, JavaScript e bancos de dados.
+                Sou um estudante de Análise e Desenvolvimento de Sistemas focado em construir soluções robustas e escaláveis utilizando Python, C# e bancos de dados complexos.
             </p>
             <a href="#projetos" class="border border-accent text-accent px-8 py-4 rounded hover:bg-accent/10 transition duration-300 font-mono text-sm" id="btn-projects">
                 Ver Projetos
@@ -177,13 +175,12 @@
                         <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank" class="text-accent hover:underline">JS</a>
                     </footer>
                 </div>
-                
+
                 <div class="bg-lightNavy p-8 rounded h-full transition hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between group">
                     <header>
                         <div class="flex justify-between items-center mb-6">
                             <i class="far fa-folder text-4xl text-accent"></i>
                             <div class="flex gap-4">
-                                <a href="#" target="_blank" class="text-lightSlate hover:text-accent text-2xl transition" title="Ver Código"><i class="fab fa-github"></i></a>
                                 <a href="https://www.afroalacoque.com.br/" target="_blank" class="text-lightSlate hover:text-accent text-2xl transition" title="Ver Online"><i class="fa-solid fa-link"></i></a>
                             </div>
                         </div>
@@ -205,10 +202,10 @@
 
     <footer class="bg-lightNavy/50 py-8 mt-10 text-center backdrop-blur-sm">
         <div class="flex justify-center space-x-8 mb-6">
-            <a href="https://github.com/igor-belo" target="_blank" class="text-slate hover:text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/igor-belo/" target="_blank" class="text-slate hover:text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/igor_belo.py/#" target="_blank" class="text-slate hover:text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-instagram"></i></a>
-            <a href="mailto:igorbello170@gmail.com" class="text-slate hover:text-accent text-2xl transition hover:-translate-y-1"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/igor-belo" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/igor-belo/" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/igor_belo.py/#" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:igorbello170@gmail.com" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1"><i class="fas fa-envelope"></i></a>
         </div>
         <p class="font-mono text-xs text-slate">Designed & Built by Igor Belo</p>
     </footer>

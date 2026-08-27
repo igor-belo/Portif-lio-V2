@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Igor Belo | Portfolio</title>
+    <title>Igor Belo | Web & Game Developer</title>
+    <meta name="description" content="Portfólio de Igor Belo — Desenvolvedor Web e de Jogos especializado em JavaScript, TypeScript, HTML, CSS e Unity/C#.">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -52,22 +53,24 @@
 
     <main class="flex-grow container mx-auto px-6 md:px-12 lg:px-24 mt-20">
 
+        <!-- HERO -->
         <section class="min-h-[80vh] flex flex-col justify-center items-start fade-in-up">
             <p class="text-accent font-mono mb-5 ml-1" id="hero-greeting">Olá, meu nome é</p>
             <h1 class="text-5xl md:text-7xl font-bold text-white mb-4 tracking-tight">
                 Igor Belo.
             </h1>
             <h2 class="text-4xl md:text-6xl font-bold text-slate mb-8">
-                <span id="hero-role">Back-End Developer.</span>
+                <span id="hero-role">Web &amp; Game Developer.</span>
             </h2>
             <p class="max-w-xl text-lg mb-10" id="hero-desc">
-                Sou um estudante de Análise e Desenvolvimento de Sistemas focado em construir soluções robustas e escaláveis utilizando Python, C# e bancos de dados complexos.
+                Desenvolvo experiências digitais de alto impacto — de interfaces web modernas e responsivas a jogos interativos com Unity e C#.
             </p>
             <a href="#projetos" class="border border-accent text-accent px-8 py-4 rounded hover:bg-accent/10 transition duration-300 font-mono text-sm" id="btn-projects">
                 Ver Projetos
             </a>
         </section>
 
+        <!-- SOBRE -->
         <section id="sobre" class="py-20">
             <div class="flex items-center mb-10">
                 <h2 class="text-2xl md:text-3xl font-bold text-white flex items-center w-full whitespace-nowrap">
@@ -79,26 +82,33 @@
             <div class="grid grid-cols-1 md:grid-cols-5 gap-12">
                 <div class="md:col-span-3 text-justify space-y-4">
                     <p id="about-text-1">
-                        Olá! Sou o Igor Belo, um solucionador de problemas apaixonado por arquitetura de software. Como desenvolvedor Back-end, aplico 
-                        <a href="https://www.python.org/" target="_blank" class="text-accent hover:underline">Python</a> e 
-                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank" class="text-accent hover:underline">JavaScript</a> 
-                        em projetos que vão desde APIs de alta performance até sistemas complexos de automação.
+                        Olá! Sou Igor Belo, desenvolvedor apaixonado por criar experiências digitais memoráveis. Atuo na interseção entre
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank" class="text-accent hover:underline">JavaScript</a> /
+                        <a href="https://www.typescriptlang.org/" target="_blank" class="text-accent hover:underline">TypeScript</a>,
+                        design cuidadoso com <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" class="text-accent hover:underline">HTML</a> &amp;
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank" class="text-accent hover:underline">CSS</a>,
+                        e desenvolvimento de jogos com <a href="https://unity.com/" target="_blank" class="text-accent hover:underline">Unity</a> e
+                        <a href="https://dotnet.microsoft.com/pt-br/" target="_blank" class="text-accent hover:underline">C#</a>.
                     </p>
                     <p id="about-text-2">
-                        Minha experiência é versátil, passando por tecnologias como 
-                        <a href="https://www.embarcadero.com/br/products/delphi" target="_blank" class="text-accent hover:underline">Delphi</a> e 
-                        <a href="https://dotnet.microsoft.com/pt-br/" target="_blank" class="text-accent hover:underline">.NET</a>. 
-                        Em bancos de dados, domino o ecossistema SQL com 
-                        <a href="https://www.postgresql.org/" target="_blank" class="text-accent hover:underline">PostgreSQL</a>, 
-                        <a href="https://firebirdsql.org/" target="_blank" class="text-accent hover:underline">Firebird</a>, 
-                        <a href="https://www.microsoft.com/pt-br/sql-server/" target="_blank" class="text-accent hover:underline">SQL Server</a> e 
-                        <a href="https://www.oracle.com/br/database/" target="_blank" class="text-accent hover:underline">Oracle</a>.
+                        No desenvolvimento web, construo interfaces responsivas e performáticas — de landing pages institucionais a sistemas completos. No universo dos jogos, aplico
+                        <a href="https://unity.com/" target="_blank" class="text-accent hover:underline">Unity</a> para criar mecânicas interativas e experiências imersivas.
                     </p>
                     <p id="about-text-3">
-                        Também exploro soluções NoSQL com 
-                        <a href="https://www.mongodb.com/pt-br" target="_blank" class="text-accent hover:underline">MongoDB</a>, 
-                        sempre buscando a ferramenta certa para criar soluções robustas e aprimorar minhas habilidades.
+                        Meu foco é sempre entregar soluções com código limpo, visual moderno e experiência de usuário que impressiona.
                     </p>
+
+                    <!-- Tech stack badges -->
+                    <div class="pt-4">
+                        <ul class="grid grid-cols-2 gap-x-4 gap-y-2 font-mono text-sm text-lightSlate">
+                            <li class="flex items-center gap-2"><span class="text-accent">▹</span> JavaScript</li>
+                            <li class="flex items-center gap-2"><span class="text-accent">▹</span> TypeScript</li>
+                            <li class="flex items-center gap-2"><span class="text-accent">▹</span> HTML &amp; CSS</li>
+                            <li class="flex items-center gap-2"><span class="text-accent">▹</span> Unity</li>
+                            <li class="flex items-center gap-2"><span class="text-accent">▹</span> C#</li>
+                            <li class="flex items-center gap-2"><span class="text-accent">▹</span> Git &amp; GitHub</li>
+                        </ul>
+                    </div>
                 </div>
 
                 <div class="md:col-span-2 flex justify-center md:justify-start relative group">
@@ -111,6 +121,7 @@
             </div>
         </section>
 
+        <!-- PROJETOS -->
         <section id="projetos" class="py-20">
             <div class="flex items-center mb-10">
                 <h2 class="text-2xl md:text-3xl font-bold text-white flex items-center w-full whitespace-nowrap">
@@ -120,43 +131,8 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <div class="bg-lightNavy p-8 rounded h-full transition hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between group">
-                    <header>
-                        <div class="flex justify-between items-center mb-6">
-                            <i class="far fa-folder text-4xl text-accent"></i>
-                            <div class="flex gap-4">
-                                <a href="https://github.com/igor-belo/backup-and-restore" target="_blank" class="text-lightSlate hover:text-accent text-2xl transition"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors" id="proj-1-title">Backup & Restore</h3>
-                        <p class="text-lightSlate text-sm mb-4" id="proj-1-desc">Ferramenta em Python/Tkinter para backups automatizados do PostgreSQL.</p>
-                    </header>
-                    <footer class="font-mono text-xs text-slate flex gap-3 mt-4">
-                        <a href="https://www.python.org/" target="_blank" class="text-accent hover:underline">Python</a>
-                        <a href="https://www.postgresql.org/" target="_blank" class="text-accent hover:underline">PostgreSQL</a>
-                        <a href="https://docs.python.org/3/library/tkinter.html" target="_blank" class="text-accent hover:underline">Tkinter</a>
-                    </footer>
-                </div>
 
-                <div class="bg-lightNavy p-8 rounded h-full transition hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between group">
-                    <header>
-                        <div class="flex justify-between items-center mb-6">
-                            <i class="far fa-folder text-4xl text-accent"></i>
-                            <div class="flex gap-4">
-                                <a href="https://github.com/igor-belo/Gerador-de-Inserts" target="_blank" class="text-lightSlate hover:text-accent text-2xl transition"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors" id="proj-2-title">Gerador de Inserts</h3>
-                        <p class="text-lightSlate text-sm mb-4" id="proj-2-desc">Script Python que gera SQL INSERTs a partir de arquivos Excel/CSV.</p>
-                    </header>
-                    <footer class="font-mono text-xs text-slate flex gap-3 mt-4">
-                        <a href="https://www.python.org/" target="_blank" class="text-accent hover:underline">Python</a>
-                        <a href="https://pandas.pydata.org/" target="_blank" class="text-accent hover:underline">Pandas</a>
-                        <a href="https://www.w3schools.com/sql/" target="_blank" class="text-accent hover:underline">SQL</a>
-                    </footer>
-                </div>
-
+                <!-- Portfólio V1 -->
                 <div class="bg-lightNavy p-8 rounded h-full transition hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between group">
                     <header>
                         <div class="flex justify-between items-center mb-6">
@@ -166,8 +142,8 @@
                                 <a href="https://igor-belo.github.io/portifolio_estatico/" target="_blank" class="text-lightSlate hover:text-accent text-2xl transition" title="Ver Online"><i class="fa-solid fa-link"></i></a>
                             </div>
                         </div>
-                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors" id="proj-3-title">Portfólio V1</h3>
-                        <p class="text-lightSlate text-sm mb-4" id="proj-3-desc">Versão anterior do meu portfólio, focado em HTML e CSS responsivo.</p>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors" id="proj-1-title">Portfólio V1</h3>
+                        <p class="text-lightSlate text-sm mb-4" id="proj-1-desc">Versão anterior do meu portfólio, focado em HTML e CSS responsivo.</p>
                     </header>
                     <footer class="font-mono text-xs text-slate flex gap-3 mt-4">
                         <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" class="text-accent hover:underline">HTML</a>
@@ -176,6 +152,7 @@
                     </footer>
                 </div>
 
+                <!-- Studio Afro Alacoque -->
                 <div class="bg-lightNavy p-8 rounded h-full transition hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between group">
                     <header>
                         <div class="flex justify-between items-center mb-6">
@@ -184,8 +161,8 @@
                                 <a href="https://www.afroalacoque.com.br/" target="_blank" class="text-lightSlate hover:text-accent text-2xl transition" title="Ver Online"><i class="fa-solid fa-link"></i></a>
                             </div>
                         </div>
-                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors" id="proj-4-title">Studio Afro Alacoque</h3>
-                        <p class="text-lightSlate text-sm mb-4" id="proj-4-desc">
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors" id="proj-2-title">Studio Afro Alacoque</h3>
+                        <p class="text-lightSlate text-sm mb-4" id="proj-2-desc">
                             Landing Page institucional moderna desenvolvida com efeitos 3D interativos e design totalmente responsivo.
                         </p>
                     </header>
@@ -196,18 +173,77 @@
                     </footer>
                 </div>
 
+                <!-- Igreja Jesurum -->
+                <div class="bg-lightNavy p-8 rounded h-full transition hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between group">
+                    <header>
+                        <div class="flex justify-between items-center mb-6">
+                            <i class="far fa-folder text-4xl text-accent"></i>
+                            <div class="flex gap-4">
+                                <a href="https://igreja-batista-jesurum.vercel.app/" target="_blank" class="text-lightSlate hover:text-accent text-2xl transition" title="Ver Online"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors" id="proj-3-title">Igreja Batista Jesurum</h3>
+                        <p class="text-lightSlate text-sm mb-4" id="proj-3-desc">Site institucional com design moderno, responsivo e navegação fluida para a congregação.</p>
+                    </header>
+                    <footer class="font-mono text-xs text-slate flex flex-wrap gap-3 mt-4">
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" class="text-accent hover:underline">HTML</a>
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank" class="text-accent hover:underline">CSS</a>
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank" class="text-accent hover:underline">JS</a>
+                    </footer>
+                </div>
+
+                <!-- Clínica Estética -->
+                <div class="bg-lightNavy p-8 rounded h-full transition hover:-translate-y-2 hover:shadow-xl flex flex-col justify-between group">
+                    <header>
+                        <div class="flex justify-between items-center mb-6">
+                            <i class="far fa-folder text-4xl text-accent"></i>
+                            <div class="flex gap-4">
+                                <button id="btn-open-clinica" onclick="openClinicaModal()" class="text-lightSlate hover:text-accent text-2xl transition" title="Ver Preview">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-accent transition-colors" id="proj-4-title">Clínica Estética — Modelo</h3>
+                        <p class="text-lightSlate text-sm mb-4" id="proj-4-desc">Modelo de site para clínica de estética com design premium, animações reveal e seções completas de serviços.</p>
+                    </header>
+                    <footer class="font-mono text-xs text-slate flex flex-wrap gap-3 mt-4">
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" class="text-accent hover:underline">HTML</a>
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank" class="text-accent hover:underline">CSS</a>
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank" class="text-accent hover:underline">JS</a>
+                    </footer>
+                </div>
+
             </div>
         </section>
     </main>
 
+    <!-- Modal Clínica -->
+    <div id="clinica-modal" class="clinica-modal-overlay" onclick="closeClinicaModal(event)">
+        <div class="clinica-modal-container">
+            <div class="clinica-modal-header">
+                <span class="clinica-modal-title" id="modal-title-clinica">Clínica Estética — Modelo</span>
+                <div class="clinica-modal-actions">
+                    <a href="clinica/index.html" target="_blank" class="clinica-modal-btn-ext" title="Abrir em nova aba">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <button onclick="closeClinicaModal()" class="clinica-modal-close" title="Fechar">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+            <iframe src="clinica/index.html" class="clinica-modal-iframe" title="Clínica Estética Preview" loading="lazy"></iframe>
+        </div>
+    </div>
+
     <footer class="bg-lightNavy/50 py-8 mt-10 text-center backdrop-blur-sm">
         <div class="flex justify-center space-x-8 mb-6">
-            <a href="https://github.com/igor-belo" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/igor-belo/" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/igor_belo.py/#" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1"><i class="fab fa-instagram"></i></a>
-            <a href="mailto:igorbello170@gmail.com" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/igor-belo" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/igor-belo/" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.behance.net/igorbelo2" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1" title="Behance"><i class="fab fa-behance"></i></a>
+            <a href="https://www.instagram.com/igor_belo.py/#" target="_blank" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:igorbello170@gmail.com" class="!text-slate hover:!text-accent text-2xl transition hover:-translate-y-1" title="E-mail"><i class="fas fa-envelope"></i></a>
         </div>
-        <p class="font-mono text-xs text-slate">Designed & Built by Igor Belo</p>
+        <p class="font-mono text-xs text-slate">Designed &amp; Built by Igor Belo</p>
     </footer>
 
     <script src="js/script.js"></script>

@@ -94,6 +94,8 @@ body.loaded > footer {
 .clinica-modal-overlay.active {
     opacity: 1;
     visibility: visible;
+    /* visibility muda na hora ao abrir, para o botão Fechar já poder receber foco */
+    transition: opacity 0.3s ease, visibility 0s;
 }
 
 .clinica-modal-container {
@@ -184,4 +186,47 @@ body.loaded > footer {
     width: 100%;
     border: none;
     display: block;
+}
+/* ── Animação de entrada do hero ──────────────────────────────── */
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Foco visível para navegação por teclado ──────────────────── */
+a:focus-visible,
+button:focus-visible,
+.toggle-checkbox:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.toggle-checkbox:focus-visible + .toggle-label {
+    box-shadow: 0 0 0 2px #0a192f, 0 0 0 4px #38bdf8;
+}
+
+/* Card sobe também quando um link dele recebe foco pelo teclado */
+.project-card:focus-within {
+    transform: translateY(-0.5rem);
+}
+
+/* ── Respeita quem prefere menos animação ─────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto !important; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Modal ocupa mais espaço em telas pequenas */
+@media (max-width: 640px) {
+    .clinica-modal-overlay { padding: 0.5rem; }
+    .clinica-modal-container { height: 94vh; }
 }

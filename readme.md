@@ -3,7 +3,7 @@
 ![Status do Projeto](https://img.shields.io/badge/Status-Finalizado-brightgreen?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-> Um portfólio moderno, responsivo e interativo desenvolvido para apresentar projetos de desenvolvimento Back-end, habilidades e experiências profissionais.
+> Um portfólio moderno, responsivo e interativo desenvolvido para apresentar meus projetos de desenvolvimento Web e de Jogos, habilidades e experiências profissionais.
 
 ---
 
@@ -35,6 +35,8 @@ O projeto foi construído utilizando tecnologias modernas e leves para garantir 
 * **✨ Fundo Animado:** Partículas interativas que reagem ao movimento do mouse.
 * **🔗 Links Inteligentes:** Tecnologias citadas no texto e nos cards possuem links diretos para suas documentações oficiais.
 * **📂 Seção de Projetos:** Grid de cards com efeitos de *hover* e links para repositórios/demo.
+* **🖼️ Preview em Modal:** O modelo da clínica abre numa janela dentro do próprio portfólio.
+* **♿ Acessibilidade:** Rótulos para leitores de tela, foco visível no teclado e respeito a `prefers-reduced-motion`.
 
 ---
 
@@ -43,12 +45,14 @@ O projeto foi construído utilizando tecnologias modernas e leves para garantir 
 ```text
 /
 ├── index.html          # Arquivo principal (Estrutura)
+├── 404.html            # Página de erro personalizada
 ├── css/
 │   └── styles.css      # Estilizações customizadas (Scrollbar, Toggle, etc.)
 ├── js/
 │   └── script.js       # Lógica de Tradução e Configuração das Partículas
-└── images/
-    └── favicon.ico     # Ícone da aba do navegador
+├── images/
+│   └── favicon.ico     # Ícone da aba do navegador
+└── clinica/            # Modelo de site de clínica estética (aberto no modal)
 
 ```
 
@@ -64,12 +68,18 @@ Acesse a pasta:
 
 Bash
 
-cd portifolio_estatico
+cd Portif-lio-V2
 Abra o arquivo index.html:
 
 Basta dar dois cliques no arquivo index.html.
 
 Ou, se usar o VS Code, instale a extensão Live Server, clique com o botão direito no HTML e escolha "Open with Live Server".
+
+## ➕ Adicionando um projeto
+
+1. Copie um bloco `<article class="project-card ...">` em `index.html` e troque links e tecnologias.
+2. Dê chaves novas aos atributos `data-i18n` do título e da descrição (ex.: `projNovoTitle`, `projNovoDesc`).
+3. Adicione essas chaves em `translations.pt` e `translations.en` no `js/script.js`.
 
 ## 🎨 Personalização
 
